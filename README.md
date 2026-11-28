@@ -1,5 +1,5 @@
 #  About Me:
-I'm an MCA student and an aspiring Software Developer with a strong interest in building scalable web applications and solving algorithmic problems. I enjoy turning ideas into practical solutions while continuously improving my technical skills.<br>
+I'm a Sugar Cane Farmer and an aspiring Software Developer with a strong interest in building scalable web applications and solving algorithmic problems. I enjoy turning ideas into practical solutions while continuously improving my technical skills.<br>
 ## What I'm working on
 Full-Stack Web Development (MERN Stack)<br>
 Data Structures & Algorithms<br>
